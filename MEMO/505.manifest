@@ -1,8 +1,8 @@
 CACHE MANIFEST 
 
 CACHE: 
-bg.jpg
-style.css
+../bg.jpg
+../style.css
 goldhen_2.4b19.bin
 index.html
 505\exploit.js
